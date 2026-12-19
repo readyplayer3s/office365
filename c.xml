@@ -11,7 +11,9 @@
       <ExcludeApp ID="Teams" />
     </Product>
   </Add>
+  <Property Name="FORCEAPPSHUTDOWN" Value="TRUE" />
+  <Property Name="PinIconsToTaskbar" Value="FALSE" />
   <Updates Enabled="TRUE" />
   <RemoveMSI />
-  <Display Level="None" AcceptEULA="TRUE" />
+  <Display Level="Full" AcceptEULA="TRUE" />
 </Configuration>
